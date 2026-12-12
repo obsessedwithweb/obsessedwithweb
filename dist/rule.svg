@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" role="img" aria-labelledby="rule-t rule-d">
+<title id="rule-t">Divider</title>
+<desc id="rule-d">Horizontal hairline rule with end ticks and a centered double-slash mark.</desc>
+<rect x="0" y="0" width="900" height="24" fill="#07090d"/>
+<g stroke="rgba(255, 255, 255, 0.09)" stroke-width="1">
+<line x1="24" y1="12.5" x2="876" y2="12.5"/>
+<line x1="24.5" y1="6" x2="24.5" y2="18"/>
+<line x1="875.5" y1="6" x2="875.5" y2="18"/>
+</g>
+<g stroke="#ffb454" stroke-width="1.5">
+<path d="M443 6 L449 18 M453 6 L459 18"/>
+</g>
+</svg>

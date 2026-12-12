@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="mat-t mat-d">
+<title id="mat-t">Systems Matrix</title>
+<desc id="mat-d">{{matrixAltXml}}</desc>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+.sans{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.idx{font-size:22px;letter-spacing:.18em;fill:var(--dim)}
+.ctitle{font-size:28px;font-weight:650;letter-spacing:.01em;fill:var(--text)}
+.rlab{font-size:22px;letter-spacing:.18em;fill:var(--dim)}
+.rval{font-size:24px;fill:var(--text)}
+.cellrule{stroke:var(--hairline);stroke-width:1}
+.seam{stroke:var(--hairline);stroke-width:1}
+</style>
+<rect x="0" y="0" width="900" height="300" fill="var(--ground)"/>
+{{cells}}
+<line class="seam" x1="360.5" y1="0" x2="360.5" y2="300"/>
+<line class="seam" x1="630.5" y1="0" x2="630.5" y2="300"/>
+<rect x="0.5" y="0.5" width="899" height="299" fill="none" stroke="var(--hairline)"/>
+</svg>

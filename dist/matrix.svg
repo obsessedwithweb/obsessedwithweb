@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="mat-t mat-d">
+<title id="mat-t">Systems Matrix</title>
+<desc id="mat-d">Systems matrix: mobile systems, security research, intelligent systems.</desc>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+.sans{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.idx{font-size:22px;letter-spacing:.18em;fill:#7d8794}
+.ctitle{font-size:28px;font-weight:650;letter-spacing:.01em;fill:#e8ecf1}
+.rlab{font-size:22px;letter-spacing:.18em;fill:#7d8794}
+.rval{font-size:24px;fill:#e8ecf1}
+.cellrule{stroke:rgba(255, 255, 255, 0.09);stroke-width:1}
+.seam{stroke:rgba(255, 255, 255, 0.09);stroke-width:1}
+</style>
+<rect x="0" y="0" width="900" height="300" fill="#07090d"/>
+<rect x="0" y="0" width="360" height="300" fill="#0c1016"/>
+<text class="idx mono" x="22" y="46">01</text>
+<text class="ctitle sans" x="22" y="84">MOBILE SYSTEMS</text>
+<line class="cellrule" x1="22" y1="102" x2="338" y2="102"/>
+<text class="rlab mono" x="22" y="138">FOCUS</text>
+<text class="rval sans" x="22" y="168">TODO</text>
+<text class="rlab mono" x="22" y="198">STACK</text>
+<text class="rval sans" x="22" y="228">DART · C++ · TYPESCRIPT</text>
+<text class="rlab mono" x="22" y="258">NOW</text>
+<text class="rval sans" x="22" y="288">TODO</text>
+<rect x="360" y="0" width="270" height="300" fill="#0c1016"/>
+<text class="idx mono" x="382" y="46">02</text>
+<text class="ctitle sans" x="382" y="84" textLength="226" lengthAdjust="spacingAndGlyphs">SECURITY RESEA…</text>
+<line class="cellrule" x1="382" y1="102" x2="608" y2="102"/>
+<text class="rlab mono" x="382" y="138">FOCUS</text>
+<text class="rval sans" x="382" y="168">TODO</text>
+<text class="rlab mono" x="382" y="198">STACK</text>
+<text class="rval sans" x="382" y="228" textLength="226" lengthAdjust="spacingAndGlyphs">PYTHON · TYPESCRI…</text>
+<text class="rlab mono" x="382" y="258">NOW</text>
+<text class="rval sans" x="382" y="288">TODO</text>
+<rect x="630" y="0" width="270" height="300" fill="#0c1016"/>
+<text class="idx mono" x="652" y="46">03</text>
+<text class="ctitle sans" x="652" y="84" textLength="226" lengthAdjust="spacingAndGlyphs">INTELLIGENT SY…</text>
+<line class="cellrule" x1="652" y1="102" x2="878" y2="102"/>
+<text class="rlab mono" x="652" y="138">FOCUS</text>
+<text class="rval sans" x="652" y="168">TODO</text>
+<text class="rlab mono" x="652" y="198">STACK</text>
+<text class="rval sans" x="652" y="228" textLength="226" lengthAdjust="spacingAndGlyphs">TYPESCRIPT · PYTH…</text>
+<text class="rlab mono" x="652" y="258">NOW</text>
+<text class="rval sans" x="652" y="288">TODO</text>
+<line class="seam" x1="360.5" y1="0" x2="360.5" y2="300"/>
+<line class="seam" x1="630.5" y1="0" x2="630.5" y2="300"/>
+<rect x="0.5" y="0.5" width="899" height="299" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
+</svg>

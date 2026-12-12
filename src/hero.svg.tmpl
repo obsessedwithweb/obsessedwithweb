@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="hero-t hero-d">
+<title id="hero-t">OPTIC // 0x618 — {{displayNameXml}}</title>
+<desc id="hero-d">{{heroAltXml}}</desc>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+.sans{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.micro{font-size:22px;letter-spacing:.18em;fill:var(--dim)}
+.name{font-size:{{nameFontSize}}px;font-weight:650;letter-spacing:-.01em;fill:var(--text)}
+.disc{font-size:{{disciplinesFontSize}}px;letter-spacing:.02em;fill:var(--text)}
+.status{font-size:24px;letter-spacing:.18em;fill:var(--text)}
+.loc{font-size:24px;letter-spacing:.18em;fill:var(--dim)}
+.meta{font-size:22px;fill:var(--dim)}
+.hair{stroke:var(--hairline);stroke-width:1}
+.tick{stroke:var(--dim);stroke-width:1}
+</style>
+<defs>
+{{avatarDef}}
+<clipPath id="avatarClip"><circle cx="200" cy="180" r="96"/></clipPath>
+</defs>
+<rect x="0" y="0" width="900" height="360" fill="var(--ground)"/>
+<rect class="hair" x="0.5" y="0.5" width="899" height="359" fill="none"/>
+<path class="tick" d="M24 36 V24 H36 M864 24 H876 V36 M876 324 V336 H864 M36 336 H24 V324"/>
+<g class="hair" fill="none">
+<path d="M48 180.5 H92 M308 180.5 H352"/>
+<path d="M200.5 32 V68 M200.5 292 V328"/>
+</g>
+<circle cx="200" cy="180" r="144" fill="none" stroke="var(--hairline)"/>
+<circle cx="200" cy="180" r="128" fill="none" stroke="var(--dim)" stroke-opacity=".45" stroke-dasharray="4 7"/>
+<g class="tick">
+<path d="M200 28 V46 M200 314 V332 M44 180 H62 M338 180 H356"/>
+</g>
+<g clip-path="url(#avatarClip)"><use href="#avatar"/></g>
+<text class="mono micro" x="400" y="72">OPTIC // 0x618</text>
+<text class="sans name" x="400" y="142">{{nameText}}</text>
+<text class="sans disc" x="400" y="190">{{disciplinesText}}</text>
+<line class="hair" x1="400" y1="218" x2="852" y2="218"/>
+<circle cx="410" cy="250" r="6" fill="var(--amber)"/>
+<text class="mono status" x="430" y="258">ONLINE</text>
+<text class="mono loc" x="592" y="258">{{locationLabel}}</text>
+<text class="mono meta" x="400" y="308">{{metaLine}}</text>
+<text class="mono micro" x="200" y="350" text-anchor="middle">RETICLE</text>
+</svg>

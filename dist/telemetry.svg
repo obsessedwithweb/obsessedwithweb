@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" role="img" aria-labelledby="tel-t tel-d">
+<title id="tel-t">Telemetry</title>
+<desc id="tel-d">Telemetry: 42 public repositories, last push 2026-01-03, top language Kotlin, status active.</desc>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
+.sans{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.idx{font-size:22px;letter-spacing:.18em;fill:#7d8794}
+.tlab{font-size:24px;letter-spacing:.14em;fill:#e8ecf1}
+.tag{font-size:22px;letter-spacing:.14em;fill:#7d8794}
+.tag-on{font-size:22px;letter-spacing:.14em;fill:#ffb454}
+.readout{font-size:22px;fill:#7d8794}
+.bar{fill:#e8ecf1;fill-opacity:.35}
+.bar-hot{fill:#4de1ff;fill-opacity:1}
+.hair{stroke:rgba(255, 255, 255, 0.09);stroke-width:1}
+</style>
+<rect x="0" y="0" width="900" height="160" fill="#07090d"/>
+<rect x="0.5" y="0.5" width="899" height="159" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
+<text class="mono idx" x="24" y="50">03 /</text>
+<text class="mono tlab" x="24" y="82">TELEMETRY</text>
+<rect x="24" y="94" width="132" height="28" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
+<text class="mono tag-on" x="90" y="115" text-anchor="middle">ACTIVE</text>
+<rect x="24" y="128" width="132" height="28" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
+<text class="mono tag" x="90" y="149" text-anchor="middle">SYNCED</text>
+<line class="hair" x1="200" y1="105.5" x2="880" y2="105.5"/>
+<rect class="bar" x="207" y="43.7" width="16" height="61.3" style="animation-delay:0.00s"/>
+<rect class="bar" x="233" y="38.0" width="16" height="67.0" style="animation-delay:0.12s"/>
+<rect class="bar" x="259" y="38.7" width="16" height="66.3" style="animation-delay:0.24s"/>
+<rect class="bar" x="285" y="29.1" width="16" height="75.9" style="animation-delay:0.36s"/>
+<rect class="bar" x="311" y="25.0" width="16" height="80.0" style="animation-delay:0.48s"/>
+<rect class="bar" x="337" y="50.0" width="16" height="55.0" style="animation-delay:0.60s"/>
+<rect class="bar" x="363" y="37.3" width="16" height="67.7" style="animation-delay:0.72s"/>
+<rect class="bar" x="389" y="33.4" width="16" height="71.6" style="animation-delay:0.84s"/>
+<rect class="bar" x="415" y="34.0" width="16" height="71.0" style="animation-delay:0.96s"/>
+<rect class="bar" x="441" y="36.0" width="16" height="69.0" style="animation-delay:1.08s"/>
+<rect class="bar" x="467" y="50.0" width="16" height="55.0" style="animation-delay:1.20s"/>
+<rect class="bar" x="493" y="37.3" width="16" height="67.7" style="animation-delay:1.32s"/>
+<rect class="bar" x="519" y="33.4" width="16" height="71.6" style="animation-delay:1.44s"/>
+<rect class="bar" x="545" y="34.7" width="16" height="70.3" style="animation-delay:1.56s"/>
+<rect class="bar" x="571" y="25.0" width="16" height="80.0" style="animation-delay:1.68s"/>
+<rect class="bar" x="597" y="57.2" width="16" height="47.8" style="animation-delay:1.80s"/>
+<rect class="bar" x="623" y="44.4" width="16" height="60.6" style="animation-delay:1.92s"/>
+<rect class="bar" x="649" y="32.8" width="16" height="72.2" style="animation-delay:2.04s"/>
+<rect class="bar" x="675" y="29.7" width="16" height="75.3" style="animation-delay:2.16s"/>
+<rect class="bar" x="701" y="30.3" width="16" height="74.7" style="animation-delay:2.28s"/>
+<rect class="bar" x="727" y="42.2" width="16" height="62.8" style="animation-delay:2.40s"/>
+<rect class="bar" x="753" y="44.4" width="16" height="60.6" style="animation-delay:2.52s"/>
+<rect class="bar bar-hot" x="779" y="33.4" width="16" height="71.6" style="animation-delay:2.64s"/>
+<rect class="bar bar-hot" x="805" y="29.1" width="16" height="75.9" style="animation-delay:2.76s"/>
+<rect class="bar bar-hot" x="831" y="58.2" width="16" height="46.8" style="animation-delay:2.88s"/>
+<rect class="bar bar-hot" x="857" y="48.4" width="16" height="56.6" style="animation-delay:3.00s"/>
+<text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">LAST PUSH 2026-01-03 · REPOS 42 · TOP LANG Kotlin</text>
+</svg>
