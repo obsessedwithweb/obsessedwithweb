@@ -6,7 +6,7 @@ Tracking prompt.md phases. One commit per phase. Updated as each phase lands.
 - [x] **Phase 1 — Pipeline:** `npm run build:fixture` → `dist/hero.svg` (static, avatar embedded once) + generated README
 - [x] **Phase 2 — Hero:** reticle, filter ghosting, rings, scanline, status pulse, reduced-motion frame
 - [x] **Phase 3 — Matrix:** 3 cells, truncation-safe, staggered sheen
-- [ ] **Phase 4 — Telemetry:** 26 bars, wave animation, readout row
+- [x] **Phase 4 — Telemetry:** 26 bars, wave animation, readout row
 - [ ] **Phase 5 — README + rule:** generated README per §9, alt texts, divider module
 - [ ] **Phase 6 — Validate + QA:** validator passes; screenshots 880/360 × reduced-motion on/off × white/dark, inspected
 - [ ] **Phase 7 — Workflow + docs:** `.github/workflows/render.yml`, `docs/DEPLOY.md`
