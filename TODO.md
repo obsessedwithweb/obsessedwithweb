@@ -9,7 +9,7 @@ Tracking prompt.md phases. One commit per phase. Updated as each phase lands.
 - [x] **Phase 4 — Telemetry:** 26 bars, wave animation, readout row
 - [x] **Phase 5 — README + rule:** generated README per §9, alt texts, divider module
 - [x] **Phase 6 — Validate + QA:** validator passes; screenshots 880/360 × reduced-motion on/off × white/dark, inspected
-- [ ] **Phase 7 — Workflow + docs:** `.github/workflows/render.yml`, `docs/DEPLOY.md`
+- [x] **Phase 7 — Workflow + docs:** `.github/workflows/render.yml`, `docs/DEPLOY.md`
 - [ ] **Phase 8 — Live run:** `npm run build` (live) + validate, or report blocker
 
 ## User TODOs (block `--release`)
