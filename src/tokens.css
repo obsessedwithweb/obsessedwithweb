@@ -1,0 +1,12 @@
+/* OPTIC // 0x618 design tokens — single source, inlined into every SVG at build.
+   The build substitutes var(--…) with these literal values so SVG-as-image
+   rendering never depends on custom-property support. */
+:root {
+  --ground: #07090d;
+  --ground-2: #0c1016;
+  --hairline: rgba(255, 255, 255, 0.09);
+  --text: #e8ecf1;
+  --dim: #7d8794;
+  --cyan: #4de1ff;
+  --amber: #ffb454;
+}

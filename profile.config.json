@@ -1,0 +1,29 @@
+{
+  "userId": 61818435,
+  "displayName": null,
+  "disciplines": ["ANDROID", "SECURITY RESEARCH", "AI/ML"],
+  "showLocation": true,
+  "location": "ALGERIA",
+  "matrix": [
+    {
+      "title": "MOBILE SYSTEMS",
+      "focus": "TODO",
+      "stack": "DART · C++ · TYPESCRIPT",
+      "now": "TODO"
+    },
+    {
+      "title": "SECURITY RESEARCH",
+      "focus": "TODO",
+      "stack": "PYTHON · TYPESCRIPT · JAVASCRIPT",
+      "now": "TODO"
+    },
+    {
+      "title": "INTELLIGENT SYSTEMS",
+      "focus": "TODO",
+      "stack": "TYPESCRIPT · PYTHON · ASTRO",
+      "now": "TODO"
+    }
+  ],
+  "links": [],
+  "pinnedOverride": []
+}

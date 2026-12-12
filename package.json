@@ -1,0 +1,16 @@
+{
+  "name": "optic-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OPTIC // 0x618 — GitHub profile README generated from precision SVG modules. Zero runtime dependencies.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:fixture": "node src/build.mjs --fixture",
+    "validate": "node scripts/validate.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
