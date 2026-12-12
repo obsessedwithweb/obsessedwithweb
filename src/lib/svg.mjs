@@ -29,6 +29,14 @@ export function renderTemplate(template, values) {
   return out;
 }
 
+// --- Hero disciplines fragment (1–2 lines, wrapped by data.mjs) ------------
+
+export function buildDisciplineTexts(lines, ys) {
+  return lines
+    .map((line, i) => `<text class="sans disc" x="400" y="${ys[i]}">${escapeXml(line)}</text>`)
+    .join("\n");
+}
+
 // --- Systems Matrix fragment -------------------------------------------------
 // Columns 360 / 270 / 270. Rows are stacked (label above value) so values get
 // the full cell width. fitCellText guarantees no overflow.

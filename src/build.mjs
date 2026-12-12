@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 
 import { fetchLiveData, fetchAvatarDataUri } from "./lib/api.mjs";
 import { normalizeFixture, normalizeLive, assembleModel, buildAlts, indexRows, dispatchSection } from "./lib/data.mjs";
-import { parseTokens, inlineTokens, renderTemplate, buildMatrixCells, buildBars } from "./lib/svg.mjs";
+import { parseTokens, inlineTokens, renderTemplate, buildMatrixCells, buildBars, buildDisciplineTexts } from "./lib/svg.mjs";
 import { escapeXml } from "./lib/text.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -76,6 +76,7 @@ async function main() {
     ...model,
     heroAltXml: escapeXml(alts.heroAlt),
     avatarDef,
+    disciplinesLines: buildDisciplineTexts(model.disciplinesLines, model.discYs),
   };
   const hero = inlineTokens(renderTemplate(templates.hero, heroValues), tokens);
   const matrix = inlineTokens(

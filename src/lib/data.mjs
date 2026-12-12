@@ -1,7 +1,30 @@
 // Normalizes fixture/live payloads into one model shape, and derives the
 // display strings every template consumes. Pure functions — deterministic.
 
-import { escapeXml, escapeMdCell, fitFontSize, truncateToWidth } from "./text.mjs";
+import { escapeXml, escapeMdCell, fitFontSize, truncateToWidth, measure } from "./text.mjs";
+
+/** Greedy word-wrap of the disciplines list at a preferred size (min 24). */
+export function wrapDisciplines(disciplines, maxWidth = 452) {
+  const opts = { letterSpacingEm: 0.02 };
+  let size = 28;
+  while (size > 24 && disciplines.some((d) => measure(d, size, opts) > maxWidth)) size -= 1;
+  const lines = [];
+  let current = "";
+  for (const d of disciplines) {
+    const candidate = current ? `${current} · ${d}` : d;
+    if (!current || measure(candidate, size, opts) <= maxWidth) {
+      current = candidate;
+    } else {
+      lines.push(current);
+      current = d;
+    }
+  }
+  if (current) lines.push(current);
+  return {
+    lines: lines.map((l) => truncateToWidth(l, maxWidth, size, opts)),
+    fontSize: size,
+  };
+}
 
 const WEEKS_SHOWN = 26;
 
@@ -62,9 +85,12 @@ export function assembleModel(data, config) {
   const nameFontSize = fitFontSize(displayName, {
     preferred: 64, min: 36, maxWidth: 452, mono: false, letterSpacingEm: -0.01,
   });
-  const disciplinesFontSize = fitFontSize(disciplines, {
-    preferred: 28, min: 24, maxWidth: 452, mono: false, letterSpacingEm: 0.02,
-  });
+  const wrapped = wrapDisciplines(config.disciplines ?? []);
+  const disciplinesFontSize = wrapped.fontSize;
+  const discFirstY = wrapped.lines.length === 1 ? 190 : 184;
+  const discYs = wrapped.lines.map((_, i) => discFirstY + i * 34);
+  const ruleY = discYs[discYs.length - 1] + 28;
+  const statusY = ruleY + 40;
 
   return {
     displayName,
@@ -73,9 +99,12 @@ export function assembleModel(data, config) {
     nameText: escapeXml(truncateToWidth(displayName, 452, nameFontSize, { letterSpacingEm: -0.01 })),
     disciplinesXml: escapeXml(disciplines),
     disciplinesFontSize,
-    disciplinesText: escapeXml(
-      truncateToWidth(disciplines, 452, disciplinesFontSize, { letterSpacingEm: 0.02 }),
-    ),
+    disciplinesLines: wrapped.lines,
+    discYs,
+    ruleY,
+    statusY,
+    dotCY: statusY - 8,
+    metaY: statusY + 50,
     loginXml: escapeXml(data.login),
     userIdXml: escapeXml(String(config.userId)),
     metaLine: escapeXml(`@${data.login} · ID ${config.userId}`),

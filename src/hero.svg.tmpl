@@ -12,10 +12,29 @@
 .meta{font-size:22px;fill:var(--dim)}
 .hair{stroke:var(--hairline);stroke-width:1}
 .tick{stroke:var(--dim);stroke-width:1}
+/* Motion: ring rotation, reticle scanline, status pulse. Transform/opacity only. */
+.ring-a{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.scan{animation:scan 10s linear infinite}
+.pulse-dot{animation:pulse 3s cubic-bezier(.19,1,.22,1) infinite}
+.pulse-ring{transform-box:fill-box;transform-origin:center;animation:pulseRing 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(288px)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes pulseRing{0%{transform:scale(.55);opacity:.7}70%{opacity:0}100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <defs>
 {{avatarDef}}
+<filter id="ghostCyan" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 0.302 0 0 0 0 0.882 0 0 0 0 1 0 0 0 0 0.55 0"/>
+</filter>
+<filter id="ghostAmber" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 1 0 0 0 0 0.706 0 0 0 0 0.329 0 0 0 0 0.55 0"/>
+</filter>
 <clipPath id="avatarClip"><circle cx="200" cy="180" r="96"/></clipPath>
+<clipPath id="ghostLClip"><circle cx="197" cy="180" r="96"/></clipPath>
+<clipPath id="ghostRClip"><circle cx="203" cy="180" r="96"/></clipPath>
+<clipPath id="reticleClip"><rect x="56" y="36" width="288" height="288"/></clipPath>
 </defs>
 <rect x="0" y="0" width="900" height="360" fill="var(--ground)"/>
 <rect class="hair" x="0.5" y="0.5" width="899" height="359" fill="none"/>
@@ -25,18 +44,24 @@
 <path d="M200.5 32 V68 M200.5 292 V328"/>
 </g>
 <circle cx="200" cy="180" r="144" fill="none" stroke="var(--hairline)"/>
-<circle cx="200" cy="180" r="128" fill="none" stroke="var(--dim)" stroke-opacity=".45" stroke-dasharray="4 7"/>
+<circle class="ring-a" cx="200" cy="180" r="128" fill="none" stroke="var(--dim)" stroke-opacity=".45" stroke-dasharray="4 7"/>
 <g class="tick">
-<path d="M200 28 V46 M200 314 V332 M44 180 H62 M338 180 H356"/>
+<path d="M200 32 V46 M200 314 V328 M44 180 H62 M338 180 H356"/>
 </g>
+<g clip-path="url(#ghostLClip)"><g filter="url(#ghostCyan)"><use href="#avatar" transform="translate(-3 0)"/></g></g>
+<g clip-path="url(#ghostRClip)"><g filter="url(#ghostAmber)"><use href="#avatar" transform="translate(3 0)"/></g></g>
 <g clip-path="url(#avatarClip)"><use href="#avatar"/></g>
+<g clip-path="url(#reticleClip)"><rect class="scan" x="56" y="36" width="288" height="2" fill="var(--cyan)" opacity=".07"/></g>
+<line class="hair" x1="376.5" y1="32" x2="376.5" y2="328"/>
+<text class="mono micro" x="852" y="42" text-anchor="end">FIG.01</text>
 <text class="mono micro" x="400" y="72">OPTIC // 0x618</text>
 <text class="sans name" x="400" y="142">{{nameText}}</text>
-<text class="sans disc" x="400" y="190">{{disciplinesText}}</text>
-<line class="hair" x1="400" y1="218" x2="852" y2="218"/>
-<circle cx="410" cy="250" r="6" fill="var(--amber)"/>
-<text class="mono status" x="430" y="258">ONLINE</text>
-<text class="mono loc" x="592" y="258">{{locationLabel}}</text>
-<text class="mono meta" x="400" y="308">{{metaLine}}</text>
+{{disciplinesLines}}
+<line class="hair" x1="400" y1="{{ruleY}}" x2="852" y2="{{ruleY}}"/>
+<circle class="pulse-ring" cx="410" cy="{{dotCY}}" r="11" fill="none" stroke="var(--amber)" stroke-width="1"/>
+<circle class="pulse-dot" cx="410" cy="{{dotCY}}" r="6" fill="var(--amber)"/>
+<text class="mono status" x="430" y="{{statusY}}">ONLINE</text>
+<text class="mono loc" x="592" y="{{statusY}}">{{locationLabel}}</text>
+<text class="mono meta" x="400" y="{{metaY}}">{{metaLine}}</text>
 <text class="mono micro" x="200" y="350" text-anchor="middle">RETICLE</text>
 </svg>
