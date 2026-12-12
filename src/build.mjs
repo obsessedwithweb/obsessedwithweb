@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 
 import { fetchLiveData, fetchAvatarDataUri } from "./lib/api.mjs";
 import { normalizeFixture, normalizeLive, assembleModel, buildAlts, indexRows, dispatchSection } from "./lib/data.mjs";
-import { parseTokens, inlineTokens, renderTemplate, buildMatrixCells, buildBars, buildDisciplineTexts } from "./lib/svg.mjs";
+import { parseTokens, inlineTokens, renderTemplate, buildMatrixCells, buildBars, buildDisciplineTexts, buildReadoutText } from "./lib/svg.mjs";
 import { escapeXml } from "./lib/text.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -90,8 +90,9 @@ async function main() {
     renderTemplate(templates.telemetry, {
       bars: buildBars(model.data.weeklyTotals),
       status: model.status,
+      statusTagClass: model.status === "ACTIVE" ? "tag-on" : "tag",
       telemetryAltXml: escapeXml(alts.telemetryAlt),
-      readoutXml: model.readoutXml,
+      readoutText: buildReadoutText(model.readout),
     }),
     tokens,
   );

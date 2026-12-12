@@ -95,6 +95,12 @@ export function buildMatrixCells(matrix) {
 // 26 weekly bars, width 16 gap 10 from x=207, baseline y=105, max height 80,
 // sqrt scale with min height 3. Latest 4 weeks are cyan.
 
+export function buildReadoutText(readout) {
+  const fit = fitCellText(readout, 666, 22, { mono: true }, 0.15);
+  const attrs = fit.textLength ? ` textLength="${fit.textLength}" lengthAdjust="spacingAndGlyphs"` : "";
+  return `<text class="mono readout" x="207" y="148"${attrs}>${escapeXml(fit.text)}</text>`;
+}
+
 export function buildBars(weeklyTotals) {
   const max = Math.max(0, ...weeklyTotals);
   return weeklyTotals

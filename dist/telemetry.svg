@@ -9,9 +9,11 @@
 .tag{font-size:22px;letter-spacing:.14em;fill:#7d8794}
 .tag-on{font-size:22px;letter-spacing:.14em;fill:#ffb454}
 .readout{font-size:22px;fill:#7d8794}
-.bar{fill:#e8ecf1;fill-opacity:.35}
+.bar{fill:#e8ecf1;fill-opacity:.35;transform-box:fill-box;transform-origin:bottom;animation:barPulse 8s ease-in-out infinite}
 .bar-hot{fill:#4de1ff;fill-opacity:1}
 .hair{stroke:rgba(255, 255, 255, 0.09);stroke-width:1}
+@keyframes barPulse{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.88)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <rect x="0" y="0" width="900" height="160" fill="#07090d"/>
 <rect x="0.5" y="0.5" width="899" height="159" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
@@ -48,5 +50,5 @@
 <rect class="bar bar-hot" x="805" y="29.1" width="16" height="75.9" style="animation-delay:2.76s"/>
 <rect class="bar bar-hot" x="831" y="58.2" width="16" height="46.8" style="animation-delay:2.88s"/>
 <rect class="bar bar-hot" x="857" y="48.4" width="16" height="56.6" style="animation-delay:3.00s"/>
-<text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">LAST PUSH 2026-01-03 · REPOS 42 · TOP LANG Kotlin</text>
+<text class="mono readout" x="207" y="148">LAST PUSH 2026-01-03 · REPOS 42 · TOP LANG Kotlin</text>
 </svg>

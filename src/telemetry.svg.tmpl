@@ -9,19 +9,21 @@
 .tag{font-size:22px;letter-spacing:.14em;fill:var(--dim)}
 .tag-on{font-size:22px;letter-spacing:.14em;fill:var(--amber)}
 .readout{font-size:22px;fill:var(--dim)}
-.bar{fill:var(--text);fill-opacity:.35}
+.bar{fill:var(--text);fill-opacity:.35;transform-box:fill-box;transform-origin:bottom;animation:barPulse 8s ease-in-out infinite}
 .bar-hot{fill:var(--cyan);fill-opacity:1}
 .hair{stroke:var(--hairline);stroke-width:1}
+@keyframes barPulse{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.88)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <rect x="0" y="0" width="900" height="160" fill="var(--ground)"/>
 <rect x="0.5" y="0.5" width="899" height="159" fill="none" stroke="var(--hairline)"/>
 <text class="mono idx" x="24" y="50">03 /</text>
 <text class="mono tlab" x="24" y="82">TELEMETRY</text>
 <rect x="24" y="94" width="132" height="28" fill="none" stroke="var(--hairline)"/>
-<text class="mono tag-on" x="90" y="115" text-anchor="middle">{{status}}</text>
+<text class="mono {{statusTagClass}}" x="90" y="115" text-anchor="middle">{{status}}</text>
 <rect x="24" y="128" width="132" height="28" fill="none" stroke="var(--hairline)"/>
 <text class="mono tag" x="90" y="149" text-anchor="middle">SYNCED</text>
 <line class="hair" x1="200" y1="105.5" x2="880" y2="105.5"/>
 {{bars}}
-<text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">{{readoutXml}}</text>
+{{readoutText}}
 </svg>
