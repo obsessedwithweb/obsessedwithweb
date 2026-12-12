@@ -1,0 +1,44 @@
+name: Render profile
+
+# Bot commits only touch dist/ and README.md, which are outside the
+# push-path filter below, so they never retrigger this workflow.
+on:
+  push:
+    paths:
+      - "src/**"
+      - "profile.config.json"
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-profile
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build profile SVGs and README
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node src/build.mjs
+
+      - name: Validate output (release gate)
+        run: node scripts/validate.mjs --release
+
+      - name: Commit rendered output if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist README.md
+          git diff --cached --quiet || git commit -m "chore: render telemetry"
+          git push
