@@ -5,15 +5,15 @@ The build renders four SVG modules (`dist/hero.svg`, `dist/matrix.svg`,
 `profile.config.json` + live GitHub API data. Nothing is published from this
 working copy automatically — no remote is configured and nothing was pushed.
 
-## Before you publish: fill the TODOs
+## Before you publish: the release gate
 
 Validation in `--release` mode (which the workflow runs) **fails while any
 `TODO` remains** in `profile.config.json` or generated output. The matrix
-cells ship with `focus` and `now` set to `"TODO"` (×3 each). Write those six
-values honestly in `profile.config.json` first, or the workflow's validate
-step will fail and no rendered output will be committed. The `stack` values
-are starting points auto-derived from public repo language bytes — rewrite
-them to match your `focus`.
+`focus`/`stack`/`now` values were completed from the owner's stated profile
+(full-stack TypeScript/Bun, Next.js, TanStack Start, Tauri; Rust learning),
+and `--release` passes on the committed live output. If you edit values back
+to placeholders, the workflow's validate step will fail and no rendered
+output will be committed until they are filled again.
 
 ## Publish commands
 
@@ -70,6 +70,10 @@ bun scripts/qa.mjs      # screenshots into qa/ (first time: bunx playwright inst
   complete without animation, and `prefers-reduced-motion` stops all loops).
 - **Disciplines wrap to two lines** in the hero (deviation from the single
   spec line, which truncates at 28 units in the 452-unit column).
+- **Disciplines/titles overridden by the owner:** the prompt's default
+  disciplines (`ANDROID · SECURITY RESEARCH · AI/ML`) and matrix titles were
+  replaced with the owner's actual profile (`WEB APPS · BACKEND SYSTEMS ·
+  TAURI DESKTOP`) — stated facts take precedence over the template defaults.
 - **Real Markdown text:** the README includes one plain text line under the
   hero (`Name (@login) — disciplines`) in addition to alt texts, so key
   facts exist as Markdown, not only inside images.

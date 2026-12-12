@@ -10,20 +10,20 @@ Edit values, commit, and the render workflow rebuilds the profile.
 | `disciplines` | string[] | Shown under the name in the hero, joined with `·`. |
 | `showLocation` | boolean | Show the country label in the hero status row. |
 | `location` | string | Country-level label only (e.g. `"ALGERIA"`). Never a city or coordinates. |
-| `matrix` | object[3] | The three Systems Matrix cells. `title` is fixed (`MOBILE SYSTEMS`, `SECURITY RESEARCH`, `INTELLIGENT SYSTEMS`); edit `focus`, `stack`, `now` per cell. Values are truncated with an ellipsis at build time if too long. |
+| `matrix` | object[3] | The three Systems Matrix cells (`WEB APPLICATIONS`, `BACKEND SYSTEMS`, `CROSS-PLATFORM APPS`); edit `title`, `focus`, `stack`, `now` per cell. Values are truncated with an ellipsis at build time if too long — keep `focus`/`now` short phrases. |
 | `links` | `{label, url}[]` | Rendered as the `DISPATCH` section in the README. Empty array = section omitted. Do not invent links you do not own. |
 | `pinnedOverride` | repo[] | Optional explicit pinned list (`{name, description, url, language}`). Empty = use GitHub pinned items from the API. |
 
 ## Stacks, focus, now
 
-`stack` values were auto-derived at scaffold time from the public-repo
-language byte totals (TypeScript, Dart, HTML, Python, JavaScript, CSS, C++,
-Astro) split across the three cells as a starting point. They are **not**
-claims about any specific project — rewrite them to match your `focus`.
+Filled from the owner's stated profile (2026-12-12): full-stack web
+development biased to backend, TypeScript on Bun, Next.js and TanStack
+Start, Tauri for multiplatform desktop apps; Python/JavaScript/C/Java
+known, Rust being learned. Keep values short — narrow cells fit roughly
+18 characters at the value font size before truncation kicks in.
 
-`focus` and `now` ship as `"TODO"`. Validation in `--release` mode fails
-while any `TODO` remains in this file or in generated output, so a release
-build is impossible until all six are written honestly.
+Validation in `--release` mode fails while any `TODO` remains in this
+file or in generated output. There are currently none.
 
 ## Example
 

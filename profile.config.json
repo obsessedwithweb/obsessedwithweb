@@ -1,27 +1,27 @@
 {
   "userId": 61818435,
   "displayName": null,
-  "disciplines": ["ANDROID", "SECURITY RESEARCH", "AI/ML"],
+  "disciplines": ["WEB APPS", "BACKEND SYSTEMS", "TAURI DESKTOP"],
   "showLocation": true,
   "location": "ALGERIA",
   "matrix": [
     {
-      "title": "MOBILE SYSTEMS",
-      "focus": "TODO",
-      "stack": "DART · C++ · TYPESCRIPT",
-      "now": "TODO"
+      "title": "WEB APPLICATIONS",
+      "focus": "Full-stack web apps",
+      "stack": "TYPESCRIPT · NEXT.JS",
+      "now": "TanStack Start on Bun"
     },
     {
-      "title": "SECURITY RESEARCH",
-      "focus": "TODO",
-      "stack": "PYTHON · TYPESCRIPT",
-      "now": "TODO"
+      "title": "BACKEND SYSTEMS",
+      "focus": "APIs & services",
+      "stack": "BUN · TYPESCRIPT",
+      "now": "Python alongside TS"
     },
     {
-      "title": "INTELLIGENT SYSTEMS",
-      "focus": "TODO",
-      "stack": "TYPESCRIPT · ASTRO",
-      "now": "TODO"
+      "title": "CROSS-PLATFORM APPS",
+      "focus": "Tauri desktop apps",
+      "stack": "TAURI · RUST",
+      "now": "Learning Rust"
     }
   ],
   "links": [],

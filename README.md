@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./dist/hero.svg?v=1ee62f822a6c179a" alt="RMA (@obsessedwithweb) — ANDROID, SECURITY RESEARCH, AI/ML. Status active, based in Algeria.">
+  <img src="./dist/hero.svg?v=9eb9ef8ed25f52cb" alt="RMA (@obsessedwithweb) — WEB APPS, BACKEND SYSTEMS, TAURI DESKTOP. Status active, based in Algeria.">
 </p>
 
-<p align="center"><strong>RMA</strong> (@obsessedwithweb) — ANDROID · SECURITY RESEARCH · AI/ML</p>
+<p align="center"><strong>RMA</strong> (@obsessedwithweb) — WEB APPS · BACKEND SYSTEMS · TAURI DESKTOP</p>
 
 <p align="center">
-  <img src="./dist/matrix.svg?v=1ee62f822a6c179a" alt="Systems matrix: mobile systems, security research, intelligent systems.">
-</p>
-
-<p align="center">
-  <img src="./dist/telemetry.svg?v=1ee62f822a6c179a" alt="Telemetry: 18 public repositories, last push 2026-12-12, top language TypeScript, status active.">
+  <img src="./dist/matrix.svg?v=9eb9ef8ed25f52cb" alt="Systems matrix: web applications, backend systems, cross-platform apps.">
 </p>
 
 <p align="center">
-  <img src="./dist/rule.svg?v=1ee62f822a6c179a" alt="Divider rule">
+  <img src="./dist/telemetry.svg?v=9eb9ef8ed25f52cb" alt="Telemetry: 18 public repositories, last push 2026-12-12, top language TypeScript, status active.">
+</p>
+
+<p align="center">
+  <img src="./dist/rule.svg?v=9eb9ef8ed25f52cb" alt="Divider rule">
 </p>
 
 ## 04 / INDEX

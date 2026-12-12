@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="mat-t mat-d">
 <title id="mat-t">Systems Matrix</title>
-<desc id="mat-d">Systems matrix: mobile systems, security research, intelligent systems.</desc>
+<desc id="mat-d">Systems matrix: web applications, backend systems, cross-platform apps.</desc>
 <style>
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}
 .sans{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -22,36 +22,36 @@
 <rect x="0" y="0" width="360" height="300" fill="#0c1016"/>
 <g clip-path="url(#cellClip0)"><rect class="sheen" x="0" y="-60" width="170" height="420" fill="#e8ecf1" opacity=".05" style="animation-delay:0s"/></g>
 <text class="idx mono" x="22" y="46">01</text>
-<text class="ctitle sans" x="22" y="84" style="font-size:28px">MOBILE SYSTEMS</text>
+<text class="ctitle sans" x="22" y="84" style="font-size:28px">WEB APPLICATIONS</text>
 <line class="cellrule" x1="22" y1="102" x2="338" y2="102"/>
 <text class="rlab mono" x="22" y="138">FOCUS</text>
-<text class="rval sans" x="22" y="168">TODO</text>
+<text class="rval sans" x="22" y="168">Full-stack web apps</text>
 <text class="rlab mono" x="22" y="198">STACK</text>
-<text class="rval sans" x="22" y="228">DART · C++ · TYPESCRIPT</text>
+<text class="rval sans" x="22" y="228">TYPESCRIPT · NEXT.JS</text>
 <text class="rlab mono" x="22" y="258">NOW</text>
-<text class="rval sans" x="22" y="288">TODO</text>
+<text class="rval sans" x="22" y="288">TanStack Start on Bun</text>
 <rect x="360" y="0" width="270" height="300" fill="#0c1016"/>
 <g clip-path="url(#cellClip1)"><rect class="sheen" x="360" y="-60" width="170" height="420" fill="#e8ecf1" opacity=".05" style="animation-delay:-4s"/></g>
 <text class="idx mono" x="382" y="46">02</text>
-<text class="ctitle sans" x="382" y="84" style="font-size:28px" textLength="226" lengthAdjust="spacingAndGlyphs">SECURITY RESEARCH</text>
+<text class="ctitle sans" x="382" y="84" style="font-size:28px" textLength="226" lengthAdjust="spacingAndGlyphs">BACKEND SYSTEMS</text>
 <line class="cellrule" x1="382" y1="102" x2="608" y2="102"/>
 <text class="rlab mono" x="382" y="138">FOCUS</text>
-<text class="rval sans" x="382" y="168">TODO</text>
+<text class="rval sans" x="382" y="168">APIs &amp; services</text>
 <text class="rlab mono" x="382" y="198">STACK</text>
-<text class="rval sans" x="382" y="228" textLength="226" lengthAdjust="spacingAndGlyphs">PYTHON · TYPESCRIPT</text>
+<text class="rval sans" x="382" y="228">BUN · TYPESCRIPT</text>
 <text class="rlab mono" x="382" y="258">NOW</text>
-<text class="rval sans" x="382" y="288">TODO</text>
+<text class="rval sans" x="382" y="288" textLength="226" lengthAdjust="spacingAndGlyphs">Python alongside TS</text>
 <rect x="630" y="0" width="270" height="300" fill="#0c1016"/>
 <g clip-path="url(#cellClip2)"><rect class="sheen" x="630" y="-60" width="170" height="420" fill="#e8ecf1" opacity=".05" style="animation-delay:-8s"/></g>
 <text class="idx mono" x="652" y="46">03</text>
-<text class="ctitle sans" x="652" y="84" style="font-size:26px" textLength="226" lengthAdjust="spacingAndGlyphs">INTELLIGENT SYSTEMS</text>
+<text class="ctitle sans" x="652" y="84" style="font-size:26px" textLength="226" lengthAdjust="spacingAndGlyphs">CROSS-PLATFORM APPS</text>
 <line class="cellrule" x1="652" y1="102" x2="878" y2="102"/>
 <text class="rlab mono" x="652" y="138">FOCUS</text>
-<text class="rval sans" x="652" y="168">TODO</text>
+<text class="rval sans" x="652" y="168" textLength="226" lengthAdjust="spacingAndGlyphs">Tauri desktop apps</text>
 <text class="rlab mono" x="652" y="198">STACK</text>
-<text class="rval sans" x="652" y="228" textLength="226" lengthAdjust="spacingAndGlyphs">TYPESCRIPT · ASTRO</text>
+<text class="rval sans" x="652" y="228">TAURI · RUST</text>
 <text class="rlab mono" x="652" y="258">NOW</text>
-<text class="rval sans" x="652" y="288">TODO</text>
+<text class="rval sans" x="652" y="288">Learning Rust</text>
 <line class="seam" x1="360.5" y1="0" x2="360.5" y2="300"/>
 <line class="seam" x1="630.5" y1="0" x2="630.5" y2="300"/>
 <rect x="0.5" y="0.5" width="899" height="299" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
