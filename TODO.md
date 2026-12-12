@@ -10,7 +10,7 @@ Tracking prompt.md phases. One commit per phase. Updated as each phase lands.
 - [x] **Phase 5 — README + rule:** generated README per §9, alt texts, divider module
 - [x] **Phase 6 — Validate + QA:** validator passes; screenshots 880/360 × reduced-motion on/off × white/dark, inspected
 - [x] **Phase 7 — Workflow + docs:** `.github/workflows/render.yml`, `docs/DEPLOY.md`
-- [ ] **Phase 8 — Live run:** `npm run build` (live) + validate, or report blocker
+- [x] **Phase 8 — Live run:** `npm run build` (live) + validate, or report blocker — live output committed (`source: "live"`); dev validate passes, `--release` fails only on the 6 matrix TODOs below
 
 ## User TODOs (block `--release`)
 - [ ] `profile.config.json` matrix `focus` ×3 (currently `TODO`)
