@@ -100,6 +100,20 @@ for (const file of svgs) {
       errors.push(`${rel}: font-size ${m[1]} is below the 22-unit minimum`);
     }
   }
+
+  // Embedded fonts: data-URI only, ≤ 40 KB of font bytes per SVG.
+  let fontBytes = 0;
+  for (const m of content.matchAll(/@font-face[\s\S]*?src:\s*url\(([^)]+)\)/g)) {
+    const target = m[1].trim().replace(/^['"]|['"]$/g, "");
+    if (!target.startsWith("data:font/")) {
+      errors.push(`${rel}: @font-face src is not a data: URI`);
+    } else {
+      fontBytes += Math.floor(((target.split(",")[1] || "").length * 3) / 4);
+    }
+  }
+  if (fontBytes > 40 * 1024) {
+    errors.push(`${rel}: embedded fonts ${fontBytes} bytes exceed 40 KB budget`);
+  }
 }
 
 // README must exist and reference only generated dist SVGs.
@@ -127,6 +141,9 @@ if (release) {
     const meta = JSON.parse(await readFile(path.join(root, "dist/.meta.json"), "utf8"));
     if (meta.source === "fixture") {
       errors.push('dist/.meta.json: source is "fixture" (release gate)');
+    }
+    if (meta.fonts !== "embedded") {
+      errors.push('dist/.meta.json: fonts is not "embedded" (release gate)');
     }
   } catch {
     errors.push("dist/.meta.json: missing or unreadable (release gate)");

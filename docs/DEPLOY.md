@@ -84,3 +84,12 @@ bun scripts/qa.mjs      # screenshots into qa/ (first time: bunx playwright inst
   only when the underlying data changed.
 - **Avatar:** fetched at `&s=256` and embedded once as a base64 data URI.
   Changing the avatar changes the content hash and therefore the output.
+- **Custom fonts (build-time only):** IBM Plex Sans 600 + IBM Plex Mono 400
+  are subsetted by glyph via the Google Fonts API during the build and
+  embedded as base64 `@font-face` data URIs — no font URL ever appears in an
+  SVG. Subsets are cached in `src/assets/font-cache/` (committed; the
+  workflow commits new cache entries when rendered text changes). If a fetch
+  fails with no cache, the build falls back to system fonts and records
+  `fonts: "fallback"` in `dist/.meta.json` (release validation then fails).
+  Verified rendering in Chromium and Firefox; Safari untested, system
+  fallback stack retained regardless.

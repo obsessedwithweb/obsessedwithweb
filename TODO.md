@@ -7,6 +7,7 @@ Tracking prompt.md phases. One commit per phase. Updated as each phase lands.
 - [x] **Phase 2 — Hero:** reticle, filter ghosting, rings, scanline, status pulse, reduced-motion frame
 - [x] **Phase 3 — Matrix:** 3 cells, truncation-safe, staggered sheen
 - [x] **Phase 4 — Telemetry:** 26 bars, wave animation, readout row
+- [x] **Phase 4.5 — Fonts:** build-time Google Fonts subset embed (IBM Plex Sans 600 / IBM Plex Mono 400), disk cache, fallback tested
 - [x] **Phase 5 — README + rule:** generated README per §9, alt texts, divider module
 - [x] **Phase 6 — Validate + QA:** validator passes; screenshots 880/360 × reduced-motion on/off × white/dark, inspected
 - [x] **Phase 7 — Workflow + docs:** `.github/workflows/render.yml`, `docs/DEPLOY.md`

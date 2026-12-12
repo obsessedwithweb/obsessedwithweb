@@ -15,6 +15,7 @@ import { fetchLiveData, fetchAvatarDataUri } from "./lib/api.mjs";
 import { normalizeFixture, normalizeLive, assembleModel, buildAlts, indexRows, dispatchSection } from "./lib/data.mjs";
 import { parseTokens, inlineTokens, renderTemplate, buildMatrixCells, buildBars, buildDisciplineTexts, buildReadoutText } from "./lib/svg.mjs";
 import { escapeXml } from "./lib/text.mjs";
+import { resolveFontFaces, injectFontFace } from "./lib/fonts.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const fixture = process.argv.includes("--fixture");
@@ -78,15 +79,15 @@ async function main() {
     avatarDef,
     disciplinesLines: buildDisciplineTexts(model.disciplinesLines, model.discYs),
   };
-  const hero = inlineTokens(renderTemplate(templates.hero, heroValues), tokens);
-  const matrix = inlineTokens(
+  let hero = inlineTokens(renderTemplate(templates.hero, heroValues), tokens);
+  let matrix = inlineTokens(
     renderTemplate(templates.matrix, {
       cells: buildMatrixCells(config.matrix),
       matrixAltXml: escapeXml(alts.matrixAlt),
     }),
     tokens,
   );
-  const telemetry = inlineTokens(
+  let telemetry = inlineTokens(
     renderTemplate(templates.telemetry, {
       bars: buildBars(model.data.weeklyTotals),
       status: model.status,
@@ -97,6 +98,23 @@ async function main() {
     tokens,
   );
   const rule = inlineTokens(renderTemplate(templates.rule, {}), tokens);
+
+  // Embed subset fonts (build-time Google Fonts fetch, disk-cached).
+  // All-or-nothing: resolve every face first, inject only on full success.
+  let fontMode = "embedded";
+  try {
+    const faces = {
+      hero: await resolveFontFaces(hero, root),
+      matrix: await resolveFontFaces(matrix, root),
+      telemetry: await resolveFontFaces(telemetry, root),
+    };
+    hero = injectFontFace(hero, faces.hero);
+    matrix = injectFontFace(matrix, faces.matrix);
+    telemetry = injectFontFace(telemetry, faces.telemetry);
+  } catch (err) {
+    console.warn(`warning: embedded fonts unavailable (${err.message}); falling back to system fonts`);
+    fontMode = "fallback";
+  }
 
   const hash = createHash("sha256")
     .update([hero, matrix, telemetry, rule].join("\n"))
@@ -121,6 +139,7 @@ async function main() {
     login: data.login,
     userId: config.userId,
     avatar: avatarSource,
+    fonts: fontMode,
   };
 
   // --- only now write outputs ---
@@ -134,7 +153,7 @@ async function main() {
   await writeFile(path.join(root, "README.md"), readme);
 
   console.log(
-    `built (${meta.source}) dist/{hero,matrix,telemetry,rule}.svg + README.md hash=${hash} avatar=${avatarSource}`,
+    `built (${meta.source}) dist/{hero,matrix,telemetry,rule}.svg + README.md hash=${hash} avatar=${avatarSource} fonts=${fontMode}`,
   );
 }
 
