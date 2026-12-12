@@ -22,8 +22,10 @@ jobs:
   render:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # checkout v6.0.3+ fixes SHA-256 repository init; v4 fails on this
+      # repo with "couldn't find remote ref <sha256>" (fetch-by-SHA).
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
 

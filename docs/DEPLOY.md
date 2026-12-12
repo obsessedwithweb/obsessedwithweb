@@ -82,6 +82,11 @@ bun scripts/qa.mjs      # screenshots into qa/ (first time: bunx playwright inst
   a cell.
 - **Determinism:** no timestamps in any output. The 6-hour schedule commits
   only when the underlying data changed.
+- **SHA-256 repository:** this repo uses git's SHA-256 object format.
+  `actions/checkout` needs v6.0.3+ (v4 fails fetching by SHA with
+  "couldn't find remote ref"); the workflow pins `actions/checkout@v6`.
+  Local pushes require a git built with SHA-256 support (`git init
+  --object-format=sha256` must work).
 - **Avatar:** fetched at `&s=256` and embedded once as a base64 data URI.
   Changing the avatar changes the content hash and therefore the output.
 - **Custom fonts (build-time only):** IBM Plex Sans 600 + IBM Plex Mono 400
