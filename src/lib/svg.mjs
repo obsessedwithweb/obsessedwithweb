@@ -1,7 +1,7 @@
 // SVG string assembly: token inlining, template substitution, and the
 // generated fragments (matrix cells, telemetry bars).
 
-import { escapeXml, fitCellText } from "./text.mjs";
+import { escapeXml, fitCellText, fitFontSize } from "./text.mjs";
 
 export function parseTokens(cssText) {
   const tokens = {};
@@ -55,20 +55,29 @@ const ROW_Y = [
 
 export function buildMatrixCells(matrix) {
   let x = 0;
-  return matrix
+  const clips = CELL_WIDTHS.map(
+    (w, i) =>
+      `<clipPath id="cellClip${i}"><rect x="${CELL_WIDTHS.slice(0, i).reduce((a, b) => a + b, 0)}" y="0" width="${w}" height="300"/></clipPath>`,
+  ).join("\n");
+  const cells = matrix
     .map((cell, i) => {
       const w = CELL_WIDTHS[i];
       const pad = 22;
       const avail = w - pad * 2;
-      const titleFit = fitCellText(cell.title, avail, 28, { letterSpacingEm: 0.01 });
+      const titleSize = fitFontSize(cell.title, {
+        preferred: 28, min: 26, maxWidth: Math.round(avail * 1.18), letterSpacingEm: 0.01,
+      });
+      const titleFit = fitCellText(cell.title, avail, titleSize, { letterSpacingEm: 0.01 }, 0.25);
+      const delay = i === 0 ? "0s" : `-${i * 4}s`;
       const parts = [
         `<rect x="${x}" y="0" width="${w}" height="300" fill="var(--ground-2)"/>`,
+        `<g clip-path="url(#cellClip${i})"><rect class="sheen" x="${x}" y="-60" width="170" height="420" fill="var(--text)" opacity=".05" style="animation-delay:${delay}"/></g>`,
         `<text class="idx mono" x="${x + pad}" y="46">${String(i + 1).padStart(2, "0")}</text>`,
-        `<text class="ctitle sans" x="${x + pad}" y="84"${titleFit.textLength ? ` textLength="${titleFit.textLength}" lengthAdjust="spacingAndGlyphs"` : ""}>${escapeXml(titleFit.text)}</text>`,
+        `<text class="ctitle sans" x="${x + pad}" y="84" style="font-size:${titleSize}px"${titleFit.textLength ? ` textLength="${titleFit.textLength}" lengthAdjust="spacingAndGlyphs"` : ""}>${escapeXml(titleFit.text)}</text>`,
         `<line class="cellrule" x1="${x + pad}" y1="102" x2="${x + w - pad}" y2="102"/>`,
       ];
       ROWS.forEach(([label, key], r) => {
-        const fit = fitCellText(cell[key] ?? "TODO", avail, 24, {});
+        const fit = fitCellText(cell[key] ?? "TODO", avail, 24, {}, 0.15);
         const [labelY, valueY] = ROW_Y[r];
         parts.push(
           `<text class="rlab mono" x="${x + pad}" y="${labelY}">${label}</text>`,
@@ -79,6 +88,7 @@ export function buildMatrixCells(matrix) {
       return parts.join("\n");
     })
     .join("\n");
+  return clips + "\n" + cells;
 }
 
 // --- Telemetry bars fragment -------------------------------------------------

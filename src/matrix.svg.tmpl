@@ -10,6 +10,10 @@
 .rval{font-size:24px;fill:var(--text)}
 .cellrule{stroke:var(--hairline);stroke-width:1}
 .seam{stroke:var(--hairline);stroke-width:1}
+/* Sheen: skewed light band crossing each cell, staggered 0s/4s/8s (negative delays). */
+.sheen{animation:sheen 12s linear infinite}
+@keyframes sheen{from{transform:translateX(-240px) skewX(-18deg)}to{transform:translateX(500px) skewX(-18deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <rect x="0" y="0" width="900" height="300" fill="var(--ground)"/>
 {{cells}}

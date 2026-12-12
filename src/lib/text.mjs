@@ -1,5 +1,5 @@
 // Text measurement / truncation helpers.
-// Widths are heuristics (mono 0.60em/char, sans 0.56em/char) kept deliberately
+// Widths are heuristics (mono 0.60em/char, sans 0.54em/char) kept deliberately
 // conservative; SVG textLength is used as a final squeeze guardrail in cells.
 
 export function escapeXml(value) {
@@ -16,7 +16,7 @@ export function escapeMdCell(value) {
 }
 
 export function measure(text, fontSize, { mono = false, letterSpacingEm = 0 } = {}) {
-  const perChar = fontSize * (mono ? 0.6 : 0.56) + fontSize * letterSpacingEm;
+  const perChar = fontSize * (mono ? 0.6 : 0.54) + fontSize * letterSpacingEm;
   return String(text).length * perChar;
 }
 

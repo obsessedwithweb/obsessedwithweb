@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./dist/hero.svg?v=b4a17126f24cbd16" alt="Fixture User (@fixture-user) — ANDROID, SECURITY RESEARCH, AI/ML. Status active, based in Algeria.">
+  <img src="./dist/hero.svg?v=3032c77b1b0d0b56" alt="Fixture User (@fixture-user) — ANDROID, SECURITY RESEARCH, AI/ML. Status active, based in Algeria.">
 </p>
 
 <p align="center"><strong>Fixture User</strong> (@fixture-user) — ANDROID · SECURITY RESEARCH · AI/ML</p>
 
 <p align="center">
-  <img src="./dist/matrix.svg?v=b4a17126f24cbd16" alt="Systems matrix: mobile systems, security research, intelligent systems.">
+  <img src="./dist/matrix.svg?v=3032c77b1b0d0b56" alt="Systems matrix: mobile systems, security research, intelligent systems.">
 </p>
 
 <p align="center">
-  <img src="./dist/telemetry.svg?v=b4a17126f24cbd16" alt="Telemetry: 42 public repositories, last push 2026-01-03, top language Kotlin, status active.">
+  <img src="./dist/telemetry.svg?v=3032c77b1b0d0b56" alt="Telemetry: 42 public repositories, last push 2026-01-03, top language Kotlin, status active.">
 </p>
 
 <p align="center">
-  <img src="./dist/rule.svg?v=b4a17126f24cbd16" alt="Divider rule">
+  <img src="./dist/rule.svg?v=3032c77b1b0d0b56" alt="Divider rule">
 </p>
 
 ## 04 / INDEX
