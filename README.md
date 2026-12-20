@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./dist/hero.svg?v=367f420f69bff597" alt="RMA (@obsessedwithweb) — WEB APPS, BACKEND SYSTEMS, TAURI DESKTOP. Status active, based in Algeria.">
+  <img src="./dist/hero.svg?v=ce3438f5e8563aa6" alt="RMA (@obsessedwithweb) — WEB APPS, BACKEND SYSTEMS, TAURI DESKTOP. Status active, based in Algeria.">
 </p>
 
 <p align="center"><strong>RMA</strong> (@obsessedwithweb) — WEB APPS · BACKEND SYSTEMS · TAURI DESKTOP</p>
 
 <p align="center">
-  <img src="./dist/matrix.svg?v=367f420f69bff597" alt="Systems matrix: web applications, backend systems, cross-platform apps.">
+  <img src="./dist/matrix.svg?v=ce3438f5e8563aa6" alt="Systems matrix: web applications, backend systems, cross-platform apps.">
 </p>
 
 <p align="center">
-  <img src="./dist/telemetry.svg?v=367f420f69bff597" alt="Telemetry: 18 public repositories, last push 2026-12-12, top language TypeScript, status active.">
+  <img src="./dist/telemetry.svg?v=ce3438f5e8563aa6" alt="Telemetry: 18 public repositories, last push 2026-12-12, top language TypeScript, status active.">
 </p>
 
 <p align="center">
-  <img src="./dist/rule.svg?v=367f420f69bff597" alt="Divider rule">
+  <img src="./dist/rule.svg?v=ce3438f5e8563aa6" alt="Divider rule">
 </p>
 
 ## 04 / INDEX

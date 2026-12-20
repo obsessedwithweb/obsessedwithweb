@@ -33,31 +33,31 @@
 <rect x="24" y="128" width="132" height="28" fill="none" stroke="rgba(255, 255, 255, 0.09)"/>
 <text class="mono tag" x="90" y="149" text-anchor="middle">SYNCED</text>
 <line class="hair" x1="200" y1="105.5" x2="880" y2="105.5"/>
-<rect class="bar" x="207" y="78.1" width="16" height="26.9" style="animation-delay:0.00s"/>
-<rect class="bar" x="233" y="50.1" width="16" height="54.9" style="animation-delay:0.12s"/>
-<rect class="bar" x="259" y="25.0" width="16" height="80.0" style="animation-delay:0.24s"/>
-<rect class="bar" x="285" y="66.0" width="16" height="39.0" style="animation-delay:0.36s"/>
-<rect class="bar" x="311" y="94.8" width="16" height="10.2" style="animation-delay:0.48s"/>
-<rect class="bar" x="337" y="76.1" width="16" height="28.9" style="animation-delay:0.60s"/>
-<rect class="bar" x="363" y="83.0" width="16" height="22.0" style="animation-delay:0.72s"/>
-<rect class="bar" x="389" y="74.1" width="16" height="30.9" style="animation-delay:0.84s"/>
-<rect class="bar" x="415" y="102.0" width="16" height="3.0" style="animation-delay:0.96s"/>
-<rect class="bar" x="441" y="67.9" width="16" height="37.1" style="animation-delay:1.08s"/>
-<rect class="bar" x="467" y="90.6" width="16" height="14.4" style="animation-delay:1.20s"/>
-<rect class="bar" x="493" y="58.8" width="16" height="46.2" style="animation-delay:1.32s"/>
-<rect class="bar" x="519" y="86.7" width="16" height="18.3" style="animation-delay:1.44s"/>
-<rect class="bar" x="545" y="102.0" width="16" height="3.0" style="animation-delay:1.56s"/>
-<rect class="bar" x="571" y="71.0" width="16" height="34.0" style="animation-delay:1.68s"/>
-<rect class="bar" x="597" y="57.4" width="16" height="47.6" style="animation-delay:1.80s"/>
-<rect class="bar" x="623" y="81.0" width="16" height="24.0" style="animation-delay:1.92s"/>
-<rect class="bar" x="649" y="87.6" width="16" height="17.4" style="animation-delay:2.04s"/>
-<rect class="bar" x="675" y="94.8" width="16" height="10.2" style="animation-delay:2.16s"/>
+<rect class="bar" x="207" y="50.1" width="16" height="54.9" style="animation-delay:0.00s"/>
+<rect class="bar" x="233" y="25.0" width="16" height="80.0" style="animation-delay:0.12s"/>
+<rect class="bar" x="259" y="66.0" width="16" height="39.0" style="animation-delay:0.24s"/>
+<rect class="bar" x="285" y="94.8" width="16" height="10.2" style="animation-delay:0.36s"/>
+<rect class="bar" x="311" y="76.1" width="16" height="28.9" style="animation-delay:0.48s"/>
+<rect class="bar" x="337" y="83.0" width="16" height="22.0" style="animation-delay:0.60s"/>
+<rect class="bar" x="363" y="74.1" width="16" height="30.9" style="animation-delay:0.72s"/>
+<rect class="bar" x="389" y="102.0" width="16" height="3.0" style="animation-delay:0.84s"/>
+<rect class="bar" x="415" y="67.9" width="16" height="37.1" style="animation-delay:0.96s"/>
+<rect class="bar" x="441" y="90.6" width="16" height="14.4" style="animation-delay:1.08s"/>
+<rect class="bar" x="467" y="58.8" width="16" height="46.2" style="animation-delay:1.20s"/>
+<rect class="bar" x="493" y="86.7" width="16" height="18.3" style="animation-delay:1.32s"/>
+<rect class="bar" x="519" y="102.0" width="16" height="3.0" style="animation-delay:1.44s"/>
+<rect class="bar" x="545" y="71.0" width="16" height="34.0" style="animation-delay:1.56s"/>
+<rect class="bar" x="571" y="57.4" width="16" height="47.6" style="animation-delay:1.68s"/>
+<rect class="bar" x="597" y="81.0" width="16" height="24.0" style="animation-delay:1.80s"/>
+<rect class="bar" x="623" y="87.6" width="16" height="17.4" style="animation-delay:1.92s"/>
+<rect class="bar" x="649" y="94.8" width="16" height="10.2" style="animation-delay:2.04s"/>
+<rect class="bar" x="675" y="78.1" width="16" height="26.9" style="animation-delay:2.16s"/>
 <rect class="bar" x="701" y="78.1" width="16" height="26.9" style="animation-delay:2.28s"/>
-<rect class="bar" x="727" y="78.1" width="16" height="26.9" style="animation-delay:2.40s"/>
-<rect class="bar" x="753" y="81.0" width="16" height="24.0" style="animation-delay:2.52s"/>
-<rect class="bar bar-hot" x="779" y="84.4" width="16" height="20.6" style="animation-delay:2.64s"/>
-<rect class="bar bar-hot" x="805" y="75.6" width="16" height="29.4" style="animation-delay:2.76s"/>
-<rect class="bar bar-hot" x="831" y="61.6" width="16" height="43.4" style="animation-delay:2.88s"/>
+<rect class="bar" x="727" y="81.0" width="16" height="24.0" style="animation-delay:2.40s"/>
+<rect class="bar" x="753" y="84.4" width="16" height="20.6" style="animation-delay:2.52s"/>
+<rect class="bar bar-hot" x="779" y="75.6" width="16" height="29.4" style="animation-delay:2.64s"/>
+<rect class="bar bar-hot" x="805" y="61.6" width="16" height="43.4" style="animation-delay:2.76s"/>
+<rect class="bar bar-hot" x="831" y="102.0" width="16" height="3.0" style="animation-delay:2.88s"/>
 <rect class="bar bar-hot" x="857" y="102.0" width="16" height="3.0" style="animation-delay:3.00s"/>
 <text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">LAST PUSH 2026-12-12 · REPOS 18 · TOP LANG TypeScript</text>
 </svg>
