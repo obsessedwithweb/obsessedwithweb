@@ -58,6 +58,6 @@
 <rect class="bar bar-hot" x="779" y="75.6" width="16" height="29.4" style="animation-delay:2.64s"/>
 <rect class="bar bar-hot" x="805" y="61.6" width="16" height="43.4" style="animation-delay:2.76s"/>
 <rect class="bar bar-hot" x="831" y="102.0" width="16" height="3.0" style="animation-delay:2.88s"/>
-<rect class="bar bar-hot" x="857" y="90.6" width="16" height="14.4" style="animation-delay:3.00s"/>
+<rect class="bar bar-hot" x="857" y="85.1" width="16" height="19.9" style="animation-delay:3.00s"/>
 <text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">LAST PUSH 2026-12-24 · REPOS 19 · TOP LANG TypeScript</text>
 </svg>
