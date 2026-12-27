@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" role="img" aria-labelledby="tel-t tel-d">
 <title id="tel-t">Telemetry</title>
-<desc id="tel-d">Telemetry: 19 public repositories, last push 2026-12-26, top language TypeScript, status active.</desc>
+<desc id="tel-d">Telemetry: 19 public repositories, last push 2026-12-26, top language Python, status active.</desc>
 <style>
 @font-face {
   font-family: 'IBM Plex Mono';
@@ -58,6 +58,6 @@
 <rect class="bar bar-hot" x="779" y="61.6" width="16" height="43.4" style="animation-delay:2.64s"/>
 <rect class="bar bar-hot" x="805" y="102.0" width="16" height="3.0" style="animation-delay:2.76s"/>
 <rect class="bar bar-hot" x="831" y="85.1" width="16" height="19.9" style="animation-delay:2.88s"/>
-<rect class="bar bar-hot" x="857" y="102.0" width="16" height="3.0" style="animation-delay:3.00s"/>
-<text class="mono readout" x="207" y="148" textLength="666" lengthAdjust="spacingAndGlyphs">LAST PUSH 2026-12-26 · REPOS 19 · TOP LANG TypeScript</text>
+<rect class="bar bar-hot" x="857" y="93.2" width="16" height="11.8" style="animation-delay:3.00s"/>
+<text class="mono readout" x="207" y="148">LAST PUSH 2026-12-26 · REPOS 19 · TOP LANG Python</text>
 </svg>
